@@ -47,4 +47,5 @@ O agente atua como uma ferramenta de **consulta, análise e explicação**, util
 - Inclusão de roteiros temáticos (natureza, inverno, gastronomia)  
 - Refinamento de respostas para diferentes perfis de viajantes  
 
+## Link do projeto
 LINK -> https://notebooklm.google.com/notebook/5a5d5295-9f2a-4e73-b2dd-3a6a9a9e8c0c
